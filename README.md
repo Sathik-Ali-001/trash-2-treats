@@ -1,6 +1,3 @@
-Sure! Here’s a clean GitHub-ready Markdown document with highlights, bullet points, and proper formatting. You can copy-paste this directly into a README.md or a GitHub wiki page.
-
----
 
 # Plastic-to-Food Vending Machine
 
@@ -87,9 +84,6 @@ To develop an intelligent recycling system that motivates people to dispose of p
 
 The Plastic-to-Food Vending Machine promotes a circular economy model, transforming waste into value. It helps reduce plastic pollution, increases recycling participation, and demonstrates how technology can drive sustainable social change.
 
----
-
-If you’d like, I can tailor this for a particular repository structure (e.g., add sections for installation, hardware schematics, code structure, API docs, or a contribution guide).
 
 
 
